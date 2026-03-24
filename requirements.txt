@@ -1,0 +1,7 @@
+# Stop N Play Zone - Requirements
+
+Since this is a static HTML, CSS, and JS web project, there are no backend dependencies or package manager requirements (like npm, pip, etc.).
+
+## Prerequisites
+- Any modern web browser (Google Chrome, Firefox, Safari, Edge) to view the site.
+- (Optional) A local development server like VS Code's "Live Server" extension for a better development experience.
